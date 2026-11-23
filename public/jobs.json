@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-21T20:24:28+09:00",
+  "updated_at": "2026-11-23T18:58:36+09:00",
   "sources": {
-    "jumpit": 23,
-    "jobkorea": 108,
-    "catch": 9,
-    "remember": 53
+    "jumpit": 22,
+    "jobkorea": 102,
+    "catch": 10,
+    "remember": 51
   },
   "stale_sources": [],
-  "total_count": 193,
+  "total_count": 185,
   "matched_count": 0,
-  "new_count": 0,
+  "new_count": 5,
   "conditions": [
     "established",
     "rapid_growth",
@@ -521,35 +521,6 @@
     },
     {
       "source": "jumpit",
-      "id": "jumpit-55415545",
-      "position": "정보지원팀 iBiz Java 개발자 채용",
-      "company": "인젠트",
-      "location": "서울 영등포구",
-      "category": "프론트엔드 개발자",
-      "annual_from": 3,
-      "annual_to": 7,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": "50만원",
-      "skills": [
-        "Java",
-        "jQuery",
-        "JSTL",
-        "Spring",
-        "Spring Boot",
-        "XML",
-        "Hibernate",
-        "Spring Security",
-        "Mybatis",
-        "Java 8"
-      ],
-      "thumbnail": "https://cdn.jumpit.co.kr/lg/images/bcs1217_11680/20225713175749942_1153_819.webp",
-      "url": "https://jumpit.saramin.co.kr/position/55415545",
-      "flags": {},
-      "first_seen": "2026-10-29"
-    },
-    {
-      "source": "jumpit",
       "id": "jumpit-55299195",
       "position": "프론트엔드 개발자 (경력)",
       "company": "학교종이",
@@ -603,6 +574,75 @@
       "url": "https://jumpit.saramin.co.kr/position/55376222",
       "flags": {},
       "first_seen": "2026-10-26"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50417312",
+      "position": "나이스평가정보 웹서비스 개발자(백엔드 프론트엔드 개발)",
+      "company": "㈜휴먼비젼",
+      "location": "서울 영등포구",
+      "category": "프론트엔드개발자",
+      "annual_from": 5,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "계약직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50417312",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-11-23"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50416755",
+      "position": "[솔트룩스] 베트남 개발자 채용(앱개발자/프론트엔드/백엔드/AI엔지니어)",
+      "company": "주식회사 솔트룩스",
+      "location": "서울 송파구 외",
+      "category": "프론트엔드개발자",
+      "annual_from": null,
+      "annual_to": null,
+      "is_newbie": true,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416755",
+      "flags": {
+        "incentive": true,
+        "club": true,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-11-23"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50411760",
+      "position": "앱/프론트엔드 개발자 채용",
+      "company": "리브리오",
+      "location": "서울 강남구",
+      "category": "프론트엔드개발자",
+      "annual_from": 3,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50411760",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-11-23"
     },
     {
       "source": "jobkorea",
@@ -676,7 +716,7 @@
     {
       "source": "jobkorea",
       "id": "jobkorea-50406131",
-      "position": "[칵테일아이오] React 프론트엔드 개발자 채용(2년-5년)",
+      "position": "[칵테일아이오] React 프론트엔드 개발자 채용(3년-5년)",
       "company": "칵테일아이오(주)",
       "location": "서울 강서구 외",
       "category": "프론트엔드개발자",
@@ -1319,29 +1359,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50356495",
-      "position": "[IT/통신] STAGE FIVE `프론트엔드 개발자` 채용 (신입/3년 이하)",
-      "company": "㈜스테이지파이브",
-      "location": "서울 송파구",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": true,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50356495",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-12"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50354787",
       "position": "[써로마인드] 풀스택 · 프론트엔드 · 백엔드 개발자 채용",
       "company": "㈜써로마인드",
@@ -1480,29 +1497,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50338946",
-      "position": "의왕 프론트 백엔드 중급 각 1명, 12월1일 시작",
-      "company": "㈜예술과기술",
-      "location": "경기 의왕시",
-      "category": "프론트엔드개발자",
-      "annual_from": 7,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "계약직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50338946",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-11"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50338476",
       "position": "디자인 역량을 가진 프론트엔드 개발자 채용",
       "company": "㈜모빌러그",
@@ -1565,29 +1559,6 @@
       "flags": {
         "incentive": false,
         "club": true,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-10"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50334204",
-      "position": "[신차연구소 카랩] React / React Native 프론트엔드 개발자",
-      "company": "㈜준컴퍼니",
-      "location": "인천 부평구",
-      "category": "프론트엔드개발자",
-      "annual_from": 3,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50334204",
-      "flags": {
-        "incentive": false,
-        "club": false,
         "refresh": false,
         "stock": false
       },
@@ -1799,29 +1770,6 @@
         "stock": false
       },
       "first_seen": "2026-11-06"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50305966",
-      "position": "[상장사/성수역] 프론트엔드 개발자",
-      "company": "브레인즈컴퍼니㈜",
-      "location": "서울 성동구",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": true,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50305966",
-      "flags": {
-        "incentive": false,
-        "club": true,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-04"
     },
     {
       "source": "jobkorea",
@@ -2423,29 +2371,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50228368",
-      "position": "Frontend Tech Lead (12년 이상)",
-      "company": "㈜에이치나인",
-      "location": "경기 성남시",
-      "category": "프론트엔드개발자",
-      "annual_from": 12,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50228368",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": true,
-        "stock": false
-      },
-      "first_seen": "2026-10-27"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50227744",
       "position": "Software Engineer, Frontend - Cross Product Growth (Engagement Part)",
       "company": "(주)당근마켓",
@@ -2719,29 +2644,6 @@
         "stock": false
       },
       "first_seen": "2026-10-18"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50163133",
-      "position": "UI/UX 디자인 및 프론트앤드 개발자 채용공고",
-      "company": "㈜스카이앤드",
-      "location": "서울 강서구",
-      "category": "프론트엔드개발자",
-      "annual_from": 5,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50163133",
-      "flags": {
-        "incentive": true,
-        "club": false,
-        "refresh": true,
-        "stock": true
-      },
-      "first_seen": "2026-10-14"
     },
     {
       "source": "jobkorea",
@@ -3020,75 +2922,6 @@
       "first_seen": "2026-09-24"
     },
     {
-      "source": "jobkorea",
-      "id": "jobkorea-50044880",
-      "position": "[코스닥/GTX킨텍스역위치]프론트엔드 개발자 채용합니다.",
-      "company": "㈜뉴엔에이아이",
-      "location": "경기 고양시",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": true,
-      "employment_type": "계약직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50044880",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-09-23"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50043453",
-      "position": "바이오리서치에이아이 Frontend Engineer 채용",
-      "company": "㈜바이오리서치에이아이",
-      "location": "서울 강남구",
-      "category": "프론트엔드개발자",
-      "annual_from": 1,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50043453",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": true
-      },
-      "first_seen": "2026-09-23"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50041490",
-      "position": "C# FrontEnd 개발자 채용",
-      "company": "㈜씨에스피아이",
-      "location": "경기 수원시 외",
-      "category": "프론트엔드개발자",
-      "annual_from": 2,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50041490",
-      "flags": {
-        "incentive": true,
-        "club": true,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-09-22"
-    },
-    {
       "source": "catch",
       "id": "catch-582859",
       "position": "[한국영업본부] D2C플랫폼 프론트엔드 개발자 채용",
@@ -3234,6 +3067,24 @@
     },
     {
       "source": "catch",
+      "id": "catch-568223",
+      "position": "[AVP] 모빌리티 서비스 Frontend Engineer 채용",
+      "company": "현대자동차",
+      "location": "서울",
+      "category": "웹개발",
+      "annual_from": 8,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "기타",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/568223",
+      "flags": {},
+      "first_seen": "2026-11-23"
+    },
+    {
+      "source": "catch",
       "id": "catch-525564",
       "position": "웹 개발자 (프론트엔드/백엔드)",
       "company": "이스트게임즈",
@@ -3249,6 +3100,24 @@
       "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/525564",
       "flags": {},
       "first_seen": null
+    },
+    {
+      "source": "remember",
+      "id": "remember-356216",
+      "position": "프론트엔드 엔지니어 (Front-end Engineer)",
+      "company": "SM하이플러스(주)",
+      "location": "서울 서대문구",
+      "category": "프론트엔드, 크로스 플랫폼",
+      "annual_from": 3,
+      "annual_to": 5,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://career.rememberapp.co.kr/job/posting/356216",
+      "flags": {},
+      "first_seen": "2026-11-23"
     },
     {
       "source": "remember",
@@ -3378,24 +3247,6 @@
     },
     {
       "source": "remember",
-      "id": "remember-352469",
-      "position": "[4분기 정기채용] IT개발팀 / 프론트엔드 개발자 (경력)",
-      "company": "(주)YG엔터테인먼트",
-      "location": "서울 마포구",
-      "category": "프론트엔드",
-      "annual_from": 3,
-      "annual_to": 12,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://career.rememberapp.co.kr/job/posting/352469",
-      "flags": {},
-      "first_seen": "2026-11-06"
-    },
-    {
-      "source": "remember",
       "id": "remember-347154",
       "position": "Frontend Engineer",
       "company": "(주)뤼튼테크놀로지스",
@@ -3486,24 +3337,6 @@
     },
     {
       "source": "remember",
-      "id": "remember-318839",
-      "position": "프론트엔드 개발자 팀장",
-      "company": "(주)누아",
-      "location": "서울 중구",
-      "category": "프론트엔드",
-      "annual_from": 8,
-      "annual_to": 20,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://career.rememberapp.co.kr/job/posting/318839",
-      "flags": {},
-      "first_seen": "2026-11-02"
-    },
-    {
-      "source": "remember",
       "id": "remember-347959",
       "position": "Frontend UX Engineer",
       "company": "(주)한국온체인인프라",
@@ -3537,24 +3370,6 @@
       "url": "https://career.rememberapp.co.kr/job/posting/347945",
       "flags": {},
       "first_seen": "2026-10-19"
-    },
-    {
-      "source": "remember",
-      "id": "remember-272040",
-      "position": "Sr. 프론트엔드 개발자 (Frontend Engineer)",
-      "company": "(주)큐빅",
-      "location": "경기 성남시 분당구",
-      "category": "프론트엔드",
-      "annual_from": 7,
-      "annual_to": 10,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://career.rememberapp.co.kr/job/posting/272040",
-      "flags": {},
-      "first_seen": "2026-10-15"
     },
     {
       "source": "remember",
