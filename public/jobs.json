@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-03T18:58:42+09:00",
+  "updated_at": "2026-12-05T11:27:54+09:00",
   "sources": {
     "jumpit": 22,
-    "jobkorea": 107,
-    "catch": 9,
-    "remember": 46
+    "jobkorea": 105,
+    "catch": 10,
+    "remember": 47
   },
   "stale_sources": [],
   "total_count": 184,
   "matched_count": 0,
-  "new_count": 8,
+  "new_count": 6,
   "conditions": [
     "established",
     "rapid_growth",
@@ -570,6 +570,98 @@
     },
     {
       "source": "jobkorea",
+      "id": "jobkorea-50489115",
+      "position": "[국비지원IT-AI분야취업]빅데이터/인공지능/자바파이썬/프론트 백엔드",
+      "company": "한국ICT인재개발원",
+      "location": "서울",
+      "category": "프론트엔드개발자",
+      "annual_from": null,
+      "annual_to": null,
+      "is_newbie": true,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50489115",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-05"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50489084",
+      "position": "[국비지원IT - AI분야취업] 빅데이터/인공지능/자바파이썬/프론트 백엔드",
+      "company": "한국ICT인재개발원",
+      "location": "서울",
+      "category": "프론트엔드개발자",
+      "annual_from": null,
+      "annual_to": null,
+      "is_newbie": true,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50489084",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-05"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50486624",
+      "position": "AI 통역 서비스 프론트엔드 개발자 채용(경력3년이상)",
+      "company": "스콘에이아이㈜",
+      "location": "서울 영등포구",
+      "category": "프론트엔드개발자",
+      "annual_from": null,
+      "annual_to": null,
+      "is_newbie": true,
+      "employment_type": "계약직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486624",
+      "flags": {
+        "incentive": true,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-05"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50482547",
+      "position": "[천안/아산] 제조업 프론트엔드 개발자 모집(경력 5년 이상)",
+      "company": "링크너드㈜",
+      "location": "충남 천안시",
+      "category": "프론트엔드개발자",
+      "annual_from": 5,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482547",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-05"
+    },
+    {
+      "source": "jobkorea",
       "id": "jobkorea-50481055",
       "position": "[과천 소재 공공기관] 프론트/백엔드 SM개발자 채용 공고",
       "company": "㈜와이데스크",
@@ -777,52 +869,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50472573",
-      "position": "[국비지원IT-AI분야취업]빅데이터/인공지능/자바파이썬/프론트 백엔드",
-      "company": "한국ICT인재개발원",
-      "location": "서울",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": true,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472573",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50473053",
-      "position": "[국비지원IT - AI분야취업] 빅데이터/인공지능/자바파이썬/프론트 백엔드",
-      "company": "한국ICT인재개발원",
-      "location": "서울",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": true,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50473053",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50472771",
       "position": "[솔로몬텍] MES 업무 FrontEnd 개발자 채용",
       "company": "㈜솔로몬텍",
@@ -870,7 +916,7 @@
     {
       "source": "jobkorea",
       "id": "jobkorea-50469102",
-      "position": "Adobe Magento 솔루션 유경험 프론트엔드 개발자 모집",
+      "position": "Adobe Commerce(Magento) 솔루션 유경험 프론트엔드 개발자 모집",
       "company": "㈜엔에프에스시스템",
       "location": "서울 금천구 외",
       "category": "프론트엔드개발자",
@@ -1503,29 +1549,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429993",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-29"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50429343",
-      "position": "(주)우보재난시스템 프론트엔드 개발자 모집",
-      "company": "㈜우보재난시스템",
-      "location": "경기 성남시",
-      "category": "프론트엔드개발자",
-      "annual_from": 3,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429343",
       "flags": {
         "incentive": false,
         "club": false,
@@ -2479,52 +2502,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50304847",
-      "position": "보험권 프론트엔드 개발자 모집(React)",
-      "company": "㈜퓨즈",
-      "location": "서울 강남구",
-      "category": "프론트엔드개발자",
-      "annual_from": 6,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50304847",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-04"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50304516",
-      "position": "API·인증서 관리 솔루션 프론트엔드 개발자 모집",
-      "company": "㈜위베어소프트",
-      "location": "서울 강남구",
-      "category": "프론트엔드개발자",
-      "annual_from": 3,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50304516",
-      "flags": {
-        "incentive": true,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-04"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50302979",
       "position": "AI 및 라이브 기반 반려동물 양육 플랫폼  프론트엔드 개발자 채용",
       "company": "㈜플레이웍스",
@@ -2568,29 +2545,6 @@
         "stock": false
       },
       "first_seen": "2026-11-04"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50298358",
-      "position": "[정규직 채용] 풀스택 개발자 (Frontend / Backend / Infra)",
-      "company": "솔앤드㈜",
-      "location": "서울 서초구",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": true,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50298358",
-      "flags": {
-        "incentive": true,
-        "club": false,
-        "refresh": true,
-        "stock": false
-      },
-      "first_seen": "2026-11-03"
     },
     {
       "source": "jobkorea",
@@ -3031,6 +2985,24 @@
     },
     {
       "source": "catch",
+      "id": "catch-585549",
+      "position": "12월 경력직 채용 (프론트엔드 개발자) ",
+      "company": "현대홈쇼핑",
+      "location": "서울",
+      "category": "웹개발, 응용프로그램개발, ERP/시스템개발/설계",
+      "annual_from": 3,
+      "annual_to": 5,
+      "is_newbie": false,
+      "employment_type": "기타",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/585549",
+      "flags": {},
+      "first_seen": "2026-12-05"
+    },
+    {
+      "source": "catch",
       "id": "catch-585056",
       "position": "Frontend Engineer - Robot Data Platform(주니어) 채용",
       "company": "디든로보틱스",
@@ -3190,6 +3162,24 @@
       "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/525564",
       "flags": {},
       "first_seen": null
+    },
+    {
+      "source": "remember",
+      "id": "remember-359386",
+      "position": "SWE (Frontend Based)",
+      "company": "(주)메이크스타",
+      "location": "서울 강남구",
+      "category": "프론트엔드, 풀스택, iOS, 크로스 플랫폼, 웹퍼블리싱, SW개발 기타",
+      "annual_from": 3,
+      "annual_to": 15,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://career.rememberapp.co.kr/job/posting/359386",
+      "flags": {},
+      "first_seen": "2026-12-05"
     },
     {
       "source": "remember",
