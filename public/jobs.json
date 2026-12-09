@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-08T09:00:36+09:00",
+  "updated_at": "2026-12-09T09:00:36+09:00",
   "sources": {
-    "jumpit": 22,
+    "jumpit": 21,
     "jobkorea": 103,
     "catch": 10,
-    "remember": 47
+    "remember": 48
   },
   "stale_sources": [],
   "total_count": 182,
   "matched_count": 0,
-  "new_count": 0,
+  "new_count": 5,
   "conditions": [
     "established",
     "rapid_growth",
@@ -236,34 +236,6 @@
       ],
       "thumbnail": "https://cdn.jumpit.co.kr/images/gukjin_252110/20255226095215649_298_123.png",
       "url": "https://jumpit.saramin.co.kr/position/55679711",
-      "flags": {},
-      "first_seen": "2026-11-29"
-    },
-    {
-      "source": "jumpit",
-      "id": "jumpit-55587273",
-      "position": "프론트엔드 개발자 (경력)",
-      "company": "학교종이",
-      "location": "세종",
-      "category": "프론트엔드 개발자",
-      "annual_from": 2,
-      "annual_to": 3,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": "50만원",
-      "skills": [
-        "Angular 2",
-        "Angular CLI",
-        "AngularJS",
-        "Electron",
-        "Firebase",
-        "RxJS",
-        "TypeScript",
-        "TailwindCSS",
-        "Capacitor"
-      ],
-      "thumbnail": "https://cdn.jumpit.co.kr/lg/images/jnyoon_106/20250314130352167_567_378.webp",
-      "url": "https://jumpit.saramin.co.kr/position/55587273",
       "flags": {},
       "first_seen": "2026-11-29"
     },
@@ -567,6 +539,98 @@
       "url": "https://jumpit.saramin.co.kr/position/55540904",
       "flags": {},
       "first_seen": "2026-11-12"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50506476",
+      "position": "Web(프론트엔드) 개발 및 운영 담당자(경력) 채용",
+      "company": "현대차증권",
+      "location": "서울 영등포구",
+      "category": "프론트엔드개발자",
+      "annual_from": null,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50506476",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-09"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50504660",
+      "position": "Adobe Commerce(Magento) 솔루션 유경험 프론트엔드 개발자 모집",
+      "company": "㈜엔에프에스시스템",
+      "location": "서울 금천구 외",
+      "category": "프론트엔드개발자",
+      "annual_from": 10,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50504660",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": true,
+        "stock": false
+      },
+      "first_seen": "2026-12-09"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50503339",
+      "position": "웹퍼블리셔 / 프론트엔드 개발자 모집공고",
+      "company": "두부(duboo)",
+      "location": "대전 유성구",
+      "category": "프론트엔드개발자",
+      "annual_from": null,
+      "annual_to": null,
+      "is_newbie": true,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50503339",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-09"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50501322",
+      "position": "[정자] SK계열사 DataHub 프론트엔드 개발(중급이상)",
+      "company": "씨앤토트플러스㈜",
+      "location": "경기 성남시",
+      "category": "프론트엔드개발자",
+      "annual_from": 7,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "프리랜서",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501322",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-09"
     },
     {
       "source": "jobkorea",
@@ -1043,29 +1107,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472771",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-12-02"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50467633",
-      "position": "[INEEJI] 프론트엔드 개발자(선임, 책임급) 모집",
-      "company": "㈜인이지",
-      "location": "경기 성남시",
-      "category": "프론트엔드개발자",
-      "annual_from": null,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467633",
       "flags": {
         "incentive": false,
         "club": false,
@@ -1697,29 +1738,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50425972",
-      "position": "[대규모채용]React·Next.js 프론트엔드 개발자 (7년 이상, 정규직)",
-      "company": "㈜씨엔씨네트웍스",
-      "location": "서울 강남구 외",
-      "category": "프론트엔드개발자",
-      "annual_from": 7,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50425972",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-29"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50424898",
       "position": "프론트엔드 개발자 (시니어)",
       "company": "㈜비버웍스",
@@ -1825,29 +1843,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421918",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-29"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50421725",
-      "position": "프론트엔드 개발자 채용공고",
-      "company": "㈜오디에스",
-      "location": "인천 연수구",
-      "category": "프론트엔드개발자",
-      "annual_from": 1,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "계약직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421725",
       "flags": {
         "incentive": false,
         "club": false,
@@ -2152,29 +2147,6 @@
         "club": false,
         "refresh": false,
         "stock": false
-      },
-      "first_seen": "2026-11-14"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50362666",
-      "position": "프론트앤드 개발자",
-      "company": "㈜스카이앤드",
-      "location": "서울 강서구",
-      "category": "프론트엔드개발자",
-      "annual_from": 5,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362666",
-      "flags": {
-        "incentive": true,
-        "club": false,
-        "refresh": true,
-        "stock": true
       },
       "first_seen": "2026-11-14"
     },
@@ -3116,6 +3088,24 @@
       "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/525564",
       "flags": {},
       "first_seen": null
+    },
+    {
+      "source": "remember",
+      "id": "remember-353166",
+      "position": "[위프(WHIF)] Frontend Engineer",
+      "company": "(주)벙커키즈",
+      "location": "서울 강남구",
+      "category": "프론트엔드, 풀스택, iOS, 안드로이드, DevOps",
+      "annual_from": 3,
+      "annual_to": 7,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://career.rememberapp.co.kr/job/posting/353166",
+      "flags": {},
+      "first_seen": "2026-12-09"
     },
     {
       "source": "remember",
