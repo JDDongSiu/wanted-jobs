@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-10T09:00:38+09:00",
+  "updated_at": "2026-12-11T09:00:36+09:00",
   "sources": {
-    "jumpit": 22,
-    "jobkorea": 100,
+    "jumpit": 21,
+    "jobkorea": 98,
     "catch": 9,
-    "remember": 47
+    "remember": 45
   },
   "stale_sources": [],
-  "total_count": 178,
+  "total_count": 173,
   "matched_count": 0,
-  "new_count": 4,
+  "new_count": 6,
   "conditions": [
     "established",
     "rapid_growth",
@@ -18,7 +18,7 @@
   "jobs": [
     {
       "source": "jumpit",
-      "id": "jumpit-55606004",
+      "id": "jumpit-55797579",
       "position": "[핀다] 웹프론트엔드 엔지니어",
       "company": "핀다",
       "location": "서울 강남구",
@@ -37,9 +37,9 @@
         "TailwindCSS"
       ],
       "thumbnail": "https://cdn.jumpit.co.kr/images/202458/20241410161412046_1080_790.png",
-      "url": "https://jumpit.saramin.co.kr/position/55606004",
+      "url": "https://jumpit.saramin.co.kr/position/55797579",
       "flags": {},
-      "first_seen": "2026-11-18"
+      "first_seen": "2026-12-11"
     },
     {
       "source": "jumpit",
@@ -492,27 +492,6 @@
     },
     {
       "source": "jumpit",
-      "id": "jumpit-55570101",
-      "position": "프론트엔드 개발자",
-      "company": "와탭랩스",
-      "location": "서울 서초구",
-      "category": "프론트엔드 개발자",
-      "annual_from": 3,
-      "annual_to": 10,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": "50만원",
-      "skills": [
-        "Git",
-        "React"
-      ],
-      "thumbnail": "https://cdn.jumpit.co.kr/lg/images/ynchoi_112299/20233314173318332_992_725.webp",
-      "url": "https://jumpit.saramin.co.kr/position/55570101",
-      "flags": {},
-      "first_seen": "2026-11-14"
-    },
-    {
-      "source": "jumpit",
       "id": "jumpit-55557154",
       "position": "App(React Native) 개발자(전문연구요원가능)",
       "company": "베스텔라랩",
@@ -567,6 +546,98 @@
     },
     {
       "source": "jobkorea",
+      "id": "jobkorea-50520976",
+      "position": "프론트엔드 개발자(프리랜서) 구인합니다",
+      "company": "투스카이",
+      "location": "서울 성동구",
+      "category": "프론트엔드개발자",
+      "annual_from": 10,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "프리랜서",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520976",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-11"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50520819",
+      "position": "증권거래 플랫폼 Front-End(React) 운영 개발자",
+      "company": "㈜라이프로그",
+      "location": "서울 영등포구",
+      "category": "프론트엔드개발자",
+      "annual_from": 10,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "프리랜서",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520819",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-11"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50520764",
+      "position": "증권사 Front-End(React) 서비스 추가 구축 및 기능 고도화 / 개발",
+      "company": "㈜라이프로그",
+      "location": "서울 영등포구",
+      "category": "프론트엔드개발자",
+      "annual_from": 10,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "프리랜서",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520764",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-11"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50520220",
+      "position": "핀테크 프론트엔드 개발자 (결제)",
+      "company": "㈜컬리",
+      "location": "서울 강남구",
+      "category": "프론트엔드개발자",
+      "annual_from": 7,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520220",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-11"
+    },
+    {
+      "source": "jobkorea",
       "id": "jobkorea-50515138",
       "position": "[AX Dept] FDE - Frontend Engineer",
       "company": "주식회사 뷰티셀렉션",
@@ -580,29 +651,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50515138",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-12-10"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50512307",
-      "position": "BNK 시스템 개선 프론트 개발자 구인",
-      "company": "㈜레노소프트",
-      "location": "부산 강서구",
-      "category": "프론트엔드개발자",
-      "annual_from": 1,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "프리랜서",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512307",
       "flags": {
         "incentive": false,
         "club": false,
@@ -1625,29 +1673,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50432806",
-      "position": "e-commerce 웹사이트 Front-End 개발자",
-      "company": "주식회사 인벤티스",
-      "location": "서울 강남구",
-      "category": "프론트엔드개발자",
-      "annual_from": 5,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50432806",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-29"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50432821",
       "position": "개발자 통합 채용 - 웹 프론트엔드 개발",
       "company": "아토머스㈜",
@@ -2292,75 +2317,6 @@
     },
     {
       "source": "jobkorea",
-      "id": "jobkorea-50341478",
-      "position": "프론트 엔지니어",
-      "company": "㈜라이온로보틱스",
-      "location": "대전 유성구",
-      "category": "프론트엔드개발자",
-      "annual_from": 5,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50341478",
-      "flags": {
-        "incentive": false,
-        "club": true,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-11"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50338476",
-      "position": "디자인 역량을 가진 프론트엔드 개발자 채용",
-      "company": "㈜모빌러그",
-      "location": "서울 광진구",
-      "category": "프론트엔드개발자",
-      "annual_from": 3,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50338476",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-11"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50338343",
-      "position": "보배드림 프론트엔드 개발자",
-      "company": "㈜보배네트워크",
-      "location": "서울 양천구",
-      "category": "프론트엔드개발자",
-      "annual_from": 2,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "계약직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50338343",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-11"
-    },
-    {
-      "source": "jobkorea",
       "id": "jobkorea-50335309",
       "position": "[(주)아이스크림미디어] 풀스택(백엔드/프론트엔드) AI 개발자 채용",
       "company": "㈜아이스크림미디어",
@@ -2404,29 +2360,6 @@
         "stock": false
       },
       "first_seen": "2026-11-10"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50321909",
-      "position": "핀테크 프론트엔드 개발자 (결제)",
-      "company": "㈜컬리",
-      "location": "서울 강남구",
-      "category": "프론트엔드개발자",
-      "annual_from": 3,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50321909",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-11-06"
     },
     {
       "source": "jobkorea",
@@ -3026,6 +2959,24 @@
       "url": "https://www.catch.co.kr/NCS/RecruitInfoDetails/525564",
       "flags": {},
       "first_seen": null
+    },
+    {
+      "source": "remember",
+      "id": "remember-360296",
+      "position": "[AX Dept] FDE - Frontend Engineer",
+      "company": "(주)뷰티셀렉션",
+      "location": "서울 강남구",
+      "category": "프론트엔드",
+      "annual_from": 3,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://career.rememberapp.co.kr/job/posting/360296",
+      "flags": {},
+      "first_seen": "2026-12-11"
     },
     {
       "source": "remember",
@@ -3767,42 +3718,6 @@
     },
     {
       "source": "remember",
-      "id": "remember-283540",
-      "position": "AI 기업 Frontend Engineer",
-      "company": "(주)유니코써치",
-      "location": "서울 강남구",
-      "category": "프론트엔드",
-      "annual_from": 2,
-      "annual_to": 15,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://career.rememberapp.co.kr/job/posting/283540",
-      "flags": {},
-      "first_seen": "2026-10-03"
-    },
-    {
-      "source": "remember",
-      "id": "remember-277849",
-      "position": "Front-end Software Engineer",
-      "company": "(주)제이앤피메디",
-      "location": "인천 연수구",
-      "category": "프론트엔드",
-      "annual_from": 4,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://career.rememberapp.co.kr/job/posting/277849",
-      "flags": {},
-      "first_seen": "2026-10-03"
-    },
-    {
-      "source": "remember",
       "id": "remember-274747",
       "position": "[엘리스] 프론트엔드 엔지니어",
       "company": "(주)엘리스",
@@ -3834,24 +3749,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://career.rememberapp.co.kr/job/posting/274653",
-      "flags": {},
-      "first_seen": "2026-10-03"
-    },
-    {
-      "source": "remember",
-      "id": "remember-267263",
-      "position": "프론트엔드 시니어 개발자",
-      "company": "(주)프로써치코리아",
-      "location": "대전 동구",
-      "category": "프론트엔드, 시스템아키텍트",
-      "annual_from": 8,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": null,
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://career.rememberapp.co.kr/job/posting/267263",
       "flags": {},
       "first_seen": "2026-10-03"
     },
