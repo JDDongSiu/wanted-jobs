@@ -1,4 +1,7 @@
 ﻿source,position,company,location,category,annual_from,annual_to,employment_type,reward_total,url
+jumpit,App(React Native) 개발자(전문연구요원가능),베스텔라랩,경기 안양시 동안구,프론트엔드 개발자,2,10,,50만원,https://jumpit.saramin.co.kr/position/55816948
+jumpit,프론트엔드 개발자,오투플러스,경기 용인시 수지구,프론트엔드 개발자,3,10,,50만원,https://jumpit.saramin.co.kr/position/55813731
+jumpit,서버/웹프론트엔지니어(그룹웨어),티시스아이티,서울 중구,프론트엔드 개발자,4,8,,50만원,https://jumpit.saramin.co.kr/position/55818903
 jumpit,[핀다] 웹프론트엔드 엔지니어,핀다,서울 강남구,프론트엔드 개발자,4,20,,50만원,https://jumpit.saramin.co.kr/position/55797579
 jumpit,서버/웹프론트엔지니어(저축은행),티시스아이티,서울 중구,"DBA,프론트엔드 개발자",4,8,,50만원,https://jumpit.saramin.co.kr/position/55795640
 jumpit,프론트엔드개발자 경력,송암시스콤,전남광주 나주시,프론트엔드 개발자,3,15,,50만원,https://jumpit.saramin.co.kr/position/55746549
@@ -18,8 +21,9 @@ jumpit,프론트엔드 개발 경력 (6~9년),텐빌리언,서울 구로구,프�
 jumpit,프론트엔드 개발 경력 (10년 이상),텐빌리언,서울 구로구,프론트엔드 개발자,10,13,,50만원,https://jumpit.saramin.co.kr/position/55592513
 jumpit,JavaScript 프론드엔드 개발자 채용,서울거래,서울 영등포구,프론트엔드 개발자,3,20,,50만원,https://jumpit.saramin.co.kr/position/55585373
 jumpit,Flutter 프론트엔드 개발자 채용,서울거래,서울 영등포구,프론트엔드 개발자,3,20,,50만원,https://jumpit.saramin.co.kr/position/55585363
-jumpit,App(React Native) 개발자(전문연구요원가능),베스텔라랩,경기 안양시 동안구,프론트엔드 개발자,2,10,,50만원,https://jumpit.saramin.co.kr/position/55557154
-jumpit,프론트엔드 개발자,오투플러스,경기 용인시 수지구,프론트엔드 개발자,3,10,,50만원,https://jumpit.saramin.co.kr/position/55540904
+jobkorea,프론트엔드 개발자 (Next.js),㈜링캠,서울 구로구,프론트엔드개발자,5,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50527763
+jobkorea,프론트엔드 개발자 (전환형 인턴),㈜넥스트그라운드,서울 강남구,프론트엔드개발자,,,인턴,,https://www.jobkorea.co.kr/Recruit/GI_Read/50525201
+jobkorea,프론트 엔지니어,㈜라이온로보틱스,대전 유성구,프론트엔드개발자,5,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50524997
 jobkorea,프론트엔드 개발자(프리랜서) 구인합니다,투스카이,서울 성동구,프론트엔드개발자,10,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50520976
 jobkorea,증권거래 플랫폼 Front-End(React) 운영 개발자,㈜라이프로그,서울 영등포구,프론트엔드개발자,10,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50520819
 jobkorea,증권사 Front-End(React) 서비스 추가 구축 및 기능 고도화 / 개발,㈜라이프로그,서울 영등포구,프론트엔드개발자,10,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50520764
@@ -27,11 +31,9 @@ jobkorea,핀테크 프론트엔드 개발자 (결제),㈜컬리,서울 강남구
 jobkorea,[AX Dept] FDE - Frontend Engineer,주식회사 뷰티셀렉션,서울 강남구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50515138
 jobkorea,[플랜잇] DB·데이터·프론트엔드 개발자 경력 채용 (정규직),㈜플랜잇,인천 연수구,프론트엔드개발자,3,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50511069
 jobkorea,Web(프론트엔드) 개발 및 운영 담당자(경력) 채용,현대차증권,서울 영등포구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50506476
-jobkorea,Adobe Commerce(Magento) 솔루션 유경험 프론트엔드 개발자 모집,㈜엔에프에스시스템,서울 금천구 외,프론트엔드개발자,10,,,,https://www.jobkorea.co.kr/Recruit/GI_Read/50504660
 jobkorea,웹퍼블리셔 / 프론트엔드 개발자 모집공고,두부(duboo),대전 유성구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50503339
 jobkorea,[정자] SK계열사 DataHub 프론트엔드 개발(중급이상),씨앤토트플러스㈜,경기 성남시,프론트엔드개발자,7,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50501322
 jobkorea,[서울거래] 신생 증권사(OTC) - 프론트엔드 UI/UX 개발자 채용,서울거래 주식회사,서울 영등포구,프론트엔드개발자,4,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50499828
-jobkorea,삼성역.공공기관.고급.프론트엔드1명.즉시-4개월,㈜필그림소프트,서울 강남구,프론트엔드개발자,10,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50498592
 jobkorea,생성형 AI 빅데이터 마케팅 플랫폼 프론트엔드(React)  채용,㈜빅링크,서울 강남구,프론트엔드개발자,2,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50497029
 jobkorea,AI 및 라이브 기반 반려동물 양육 플랫폼  프론트엔드 개발자 채용,㈜플레이웍스,서울 강남구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50495941
 jobkorea,프론트엔드 개발자,㈜아인잡,서울 강남구,프론트엔드개발자,3,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50493568
@@ -50,10 +52,8 @@ jobkorea,SI/SM 프론트엔드 REACT 개발,슈퍼브이,서울 중구 외,프�
 jobkorea,[XVIVE] 인터랙티브 프론트엔드 개발자,㈜엑스바이브,서울 마포구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50474048
 jobkorea,"Software Engineer, Frontend - 로컬 잡스 (레슨/과외 팀)",(주)당근마켓,서울 서초구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50474006
 jobkorea,[솔로몬텍] MES 업무 FrontEnd 개발자 채용,㈜솔로몬텍,충남 당진시,프론트엔드개발자,4,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50472771
-jobkorea,"보건안전연구원(Backend, Frontend) 기간제 채용",㈔대한산업보건협회,충북 청주시,프론트엔드개발자,3,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50466807
 jobkorea,Frontend 개발자,씨메스로보틱스㈜,서울 강남구 외,프론트엔드개발자,3,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50464482
 jobkorea,[다우키움계열사] 웹 프론트 개발자 (7년 이상),키다리스튜디오,서울 성동구,프론트엔드개발자,7,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50461682
-jobkorea,프론트엔드 개발자 (Next.js),㈜링캠,서울 구로구,프론트엔드개발자,5,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50459638
 jobkorea,[정규직] Vue.Js/React/Java 프론트 및 백엔드 개발자 상시 채용,㈜씨에스피아이,서울 서초구 외,프론트엔드개발자,6,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50436238
 jobkorea,[경력] 백엔드 / 프론트엔드 개발자 채용 공고,㈜아이림프,서울 금천구,프론트엔드개발자,5,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50456909
 jobkorea,[경력] 백엔드 / 프론트엔드 개발자 채용 공고,㈜아이젝스,서울 금천구,프론트엔드개발자,5,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50456662
@@ -63,12 +63,10 @@ jobkorea,[카슈어] 프론트엔드 개발자 (React / 경력 3년 이상),슈�
 jobkorea,"리츠에서 프론트엔드,앱 개발자를 모십니다",㈜리츠,경기 성남시,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50452377
 jobkorea,B2B 동물병원 EMR 프론트엔드 개발자 (4-6년),㈜인투씨엔에스,경기 용인시,프론트엔드개발자,4,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50451227
 jobkorea,[디스트릭트] 프론트엔드 엔지니어 (Web · App) 담당 채용,㈜디스트릭트코리아,서울 강남구,프론트엔드개발자,6,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50446402
-jobkorea,프론트엔드 개발자 (전환형 인턴),㈜넥스트그라운드,서울 강남구,프론트엔드개발자,,,인턴,,https://www.jobkorea.co.kr/Recruit/GI_Read/50445327
 jobkorea,[오버맵스] Product Engineer (프론트엔드·백엔드 개발자),㈜오버맵스,서울 서초구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50444200
 jobkorea,[도쿄근무]프론트 엔지니어 경력모집(일본어 필수),이이넥서스,,프론트엔드개발자,1,,,,https://www.jobkorea.co.kr/Recruit/GI_Read/50440855
 jobkorea,[신입/경력] JAVA/JSP 프론트엔드/백엔드 개발자  정규직/프리랜서 채용,㈜에이블짐정보,서울 송파구,프론트엔드개발자,,,,,https://www.jobkorea.co.kr/Recruit/GI_Read/50438419
 jobkorea,[경력/중급이상] JAVA 프론트/백엔드/풀스택 웹개발자 채용,㈜에이블짐정보,서울 송파구,프론트엔드개발자,6,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50437614
-jobkorea,"[인턴] Web 프론트엔드 개발자 모집(스마트팩토리, AI 솔루션)",㈜세인티,서울 강서구,프론트엔드개발자,,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50432913
 jobkorea,개발자 통합 채용 - 웹 프론트엔드 개발,아토머스㈜,서울 강남구,프론트엔드개발자,,,계약직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50432821
 jobkorea,[위더스콘텐츠] 인플루언서 매칭 플랫폼 프론트 개발자 채용,위더스콘텐츠,부산 해운대구,프론트엔드개발자,,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50429993
 jobkorea,[AI 기반 개발] React·TypeScript 프론트엔드 개발자 채용 (Tech Lead),㈜소프트웍스,서울 중구,프론트엔드개발자,7,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50426005
@@ -85,7 +83,6 @@ jobkorea,[핀다] 웹프론트엔드 엔지니어,핀다,서울 강남구,프론
 jobkorea,에스오더(부산본부) 태블릿 메뉴판 프론트앤드 개발자 채용합니다.,㈜에스오더,부산 해운대구,프론트엔드개발자,3,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50392459
 jobkorea,[미리캔버스] 프론트엔드 엔지니어 (Product),㈜미리디,서울 구로구,프론트엔드개발자,5,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50388815
 jobkorea,"Product Engineer (백엔드/프론트엔드, 2년 이상/5년 이하)",㈜빌드잇,경기 성남시,프론트엔드개발자,2,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50386499
-jobkorea,프로덕트 프론트엔드 개발자(JavaScript·TypeScript),시큐어포인트,대전 유성구,프론트엔드개발자,5,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50384917
 jobkorea,[SBS아카데미 컴퓨터AIX학원 광주] 프론트엔드 강사 구인,㈜에스씨에이아카데미광주,전남광주 동구,프론트엔드개발자,,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50383867
 jobkorea,[하이브랩] 프론트엔드 개발자 채용 (6년차 이상),하이브랩,경기 성남시,프론트엔드개발자,6,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50372432
 jobkorea,React 프론트 개발 프로젝트,㈜디와이즈,서울 강남구,프론트엔드개발자,9,,프리랜서,,https://www.jobkorea.co.kr/Recruit/GI_Read/50371085
@@ -94,7 +91,6 @@ jobkorea,Frontend Engineer-미들(리드),벳칭㈜,서울 서초구,프론트�
 jobkorea,Frontend Engineer - 미들(리드),벳칭㈜,서울 서초구,프론트엔드개발자,3,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50357852
 jobkorea,Daum 포털 프론트엔드 엔지니어 채용,㈜다음,경기 성남시,프론트엔드개발자,4,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50350312
 jobkorea,[써로마인드] 풀스택 · 프론트엔드 · 백엔드 개발자 채용,㈜써로마인드,서울 관악구,프론트엔드개발자,5,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50354787
-jobkorea,시니어 프론트엔드 개발자,㈜비버웍스,서울 서초구,프론트엔드개발자,8,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50312454
 jobkorea,[미니게이트] 미래기술연구소 프론트엔드 풀스텍개발자 모집,㈜미니게이트,서울 강남구,프론트엔드개발자,7,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50349359
 jobkorea,[웹에이전시 ㈜뮤자인] 웹퍼블리셔/프론트 개발자 인재 채용 (1년 이상),뮤자인,서울 강동구,프론트엔드개발자,1,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50348055
 jobkorea,[(주)아이스크림미디어] 풀스택(백엔드/프론트엔드) AI 개발자 채용,㈜아이스크림미디어,경기 성남시,프론트엔드개발자,4,,정규직,,https://www.jobkorea.co.kr/Recruit/GI_Read/50335309
@@ -153,12 +149,10 @@ remember,프론트엔드 엔지니어 (Growth Frontend Engineer),(주)일레븐,
 remember,이커머스 플랫폼 프론트 개발자,(주)버킷스토어,서울 강남구,"프론트엔드, 풀스택, 웹퍼블리싱, DevOps, QA·테스터·검증",8,15,,,https://career.rememberapp.co.kr/job/posting/339564
 remember,"[쿠팡] Senior, Frontend Engineer (Coupang Ads-ACI Intelligence)",쿠팡(주),서울 광진구,프론트엔드,5,,,,https://career.rememberapp.co.kr/job/posting/339420
 remember,B2B Front-end Developer,캐치테이블,경기 성남시 분당구,프론트엔드,5,10,,,https://career.rememberapp.co.kr/job/posting/337909
-remember,프론트엔드 개발자 (React),(주)위펀,서울 강남구,"프론트엔드, 풀스택, 시스템아키텍트, QA·테스터·검증, SW개발 기타",5,,,,https://career.rememberapp.co.kr/job/posting/336695
 remember,기술연구소 프론트엔드 개발자(경력직),(주)티앤디소프트,경기 성남시 수정구,프론트엔드,3,10,,,https://career.rememberapp.co.kr/job/posting/336650
 remember,커머스 시니어 프론트엔드 개발,(주)컬리,서울 강남구,프론트엔드,8,12,,,https://career.rememberapp.co.kr/job/posting/335046
 remember,커머스 주니어 프론트엔드 개발,(주)컬리,서울 강남구,프론트엔드,4,8,,,https://career.rememberapp.co.kr/job/posting/335043
 remember,[헤렌/공비서] 시니어 프론트엔드 개발자 (7년차~),(주)헤렌,서울 성동구,"프론트엔드, 풀스택",7,15,,,https://career.rememberapp.co.kr/job/posting/330010
-remember,[AI Platform Div] 프론트엔드 웹 개발자,(주)베이글코드,서울 강남구,프론트엔드,7,15,,,https://career.rememberapp.co.kr/job/posting/286362
 remember,Frontend Engineer (Fleet Management System),(주)유모스원,서울 서초구,프론트엔드,4,,,,https://career.rememberapp.co.kr/job/posting/325293
 remember,[2년~7년] Frontend Engineer (React / Next.js),(주)스펙터,서울 강남구,프론트엔드,2,7,,,https://career.rememberapp.co.kr/job/posting/303399
 remember,Frontend Developer,(주)애쉬코어테크놀로지스,서울 강남구,프론트엔드,3,10,,,https://career.rememberapp.co.kr/job/posting/324096
