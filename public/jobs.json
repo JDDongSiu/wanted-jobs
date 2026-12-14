@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13T12:34:56+09:00",
+  "updated_at": "2026-12-14T18:43:20+09:00",
   "sources": {
     "jumpit": 22,
-    "jobkorea": 91,
+    "jobkorea": 93,
     "catch": 9,
     "remember": 43
   },
   "stale_sources": [],
-  "total_count": 165,
+  "total_count": 167,
   "matched_count": 0,
-  "new_count": 0,
+  "new_count": 5,
   "conditions": [
     "established",
     "rapid_growth",
@@ -571,6 +571,121 @@
     },
     {
       "source": "jobkorea",
+      "id": "jobkorea-50538266",
+      "position": "(주)지에스엘티 프론트앤드 개발자 채용",
+      "company": "㈜지에스엘티",
+      "location": "경기 전지역",
+      "category": "프론트엔드개발자",
+      "annual_from": 3,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538266",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50538232",
+      "position": "[정규/발산]한국가스공사 React 프론트엔드·퍼블리싱(고급)",
+      "company": "㈜씨엔씨네트웍스",
+      "location": "서울 강서구",
+      "category": "프론트엔드개발자",
+      "annual_from": 8,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538232",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50533399",
+      "position": "[투비소프트] 자사 이커머스 쇼핑몰 프론트엔드 개발 경력직 채용",
+      "company": "㈜투비소프트",
+      "location": "서울 강남구",
+      "category": "프론트엔드개발자",
+      "annual_from": 8,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "정규직",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50533399",
+      "flags": {
+        "incentive": true,
+        "club": true,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50532066",
+      "position": "Veu3 프론트엔트 중급 개발자",
+      "company": "이든웍스",
+      "location": "경기 의왕시",
+      "category": "프론트엔드개발자",
+      "annual_from": 6,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": "프리랜서",
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532066",
+      "flags": {
+        "incentive": false,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
+      "source": "jobkorea",
+      "id": "jobkorea-50531259",
+      "position": "[NPLEY 엔플레이] AI 프로덕트 빌더 모집 (디자인·프론트엔드)",
+      "company": "NPLEY(엔플레이)",
+      "location": "서울 서초구",
+      "category": "프론트엔드개발자",
+      "annual_from": 2,
+      "annual_to": null,
+      "is_newbie": false,
+      "employment_type": null,
+      "reward_total": null,
+      "skills": [],
+      "thumbnail": null,
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531259",
+      "flags": {
+        "incentive": true,
+        "club": false,
+        "refresh": false,
+        "stock": false
+      },
+      "first_seen": "2026-12-14"
+    },
+    {
+      "source": "jobkorea",
       "id": "jobkorea-50527763",
       "position": "프론트엔드 개발자 (Next.js)",
       "company": "㈜링캠",
@@ -814,29 +929,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50503339",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-12-09"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50501322",
-      "position": "[정자] SK계열사 DataHub 프론트엔드 개발(중급이상)",
-      "company": "씨앤토트플러스㈜",
-      "location": "경기 성남시",
-      "category": "프론트엔드개발자",
-      "annual_from": 7,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "프리랜서",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501322",
       "flags": {
         "incentive": false,
         "club": false,
@@ -1439,29 +1531,6 @@
         "incentive": false,
         "club": true,
         "refresh": true,
-        "stock": false
-      },
-      "first_seen": "2026-11-30"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50452851",
-      "position": "[카슈어] 프론트엔드 개발자 (React / 경력 3년 이상)",
-      "company": "슈어테크㈜",
-      "location": "서울 광진구",
-      "category": "프론트엔드개발자",
-      "annual_from": 3,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50452851",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
         "stock": false
       },
       "first_seen": "2026-11-30"
@@ -2516,29 +2585,6 @@
       "skills": [],
       "thumbnail": null,
       "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50251137",
-      "flags": {
-        "incentive": false,
-        "club": false,
-        "refresh": false,
-        "stock": false
-      },
-      "first_seen": "2026-10-27"
-    },
-    {
-      "source": "jobkorea",
-      "id": "jobkorea-50226052",
-      "position": "프론트엔드 개발자 (React)",
-      "company": "㈜위펀",
-      "location": "서울 강남구 외",
-      "category": "프론트엔드개발자",
-      "annual_from": 5,
-      "annual_to": null,
-      "is_newbie": false,
-      "employment_type": "정규직",
-      "reward_total": null,
-      "skills": [],
-      "thumbnail": null,
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50226052",
       "flags": {
         "incentive": false,
         "club": false,
